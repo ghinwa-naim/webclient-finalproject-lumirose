@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Lumirose</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Lumirose</h1>
+            <p>BEAUTY • BODY • CARE</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="signin.html">Sign In</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Sign In Section -->
+    <section class="signin-section">
+
+        <div class="signin-container">
+
+            <div class="signin-image">
+                <img src="c:\Users\Lenovo\Desktop\1 december webclient\WhatsApp Image 2026-12-21 at 1.59.08 PM.jpeg" alt="Lumirose Body Care Collection">
+            </div>
+
+            <div class="signin-form">
+
+                <p class="small-title">WELCOME BACK</p>
+
+                <h2>Sign In</h2>
+
+                <p class="form-description">
+                    Welcome back to Lumirose. Sign in to continue exploring our body-care collection.
+                </p>
+
+                <form id="signinForm">
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="signinEmail" name="email"
+                           placeholder="Enter your email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="signinPassword" name="password"
+                           placeholder="Enter your password" required>
+
+                    <div class="signin-options">
+                        <label>
+                            <input type="checkbox" id="rememberMe">
+                            Remember Me
+                        </label>
+
+                        <a href="#" id="forgotPassword">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="main-btn">
+                        Sign In
+                    </button>
+
+                    <p id="signinMessage"></p>
+
+                </form>
+
+                <p class="signup-link">
+                    Don't have an account?
+                    <a href="signup.html">Create an Account</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">
+            <h1>Lumirose</h1>
+            <p>BEAUTY • BODY • CARE</p>
+        </div>
+
+        <p class="copyright">
+            © 2026 Lumirose. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
